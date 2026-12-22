@@ -440,6 +440,7 @@
 
     <nav class="nav-strip">
       <a class="nav-pill" href="#access" data-i18n="navAccess">🔑 출입·와이파이</a>
+      <a class="nav-pill" href="#parking" data-i18n="navParking">🚗 주차 안내</a>
       <a class="nav-pill" href="#etiquette" data-i18n="navEtiquette">👟 기본 수칙</a>
       <a class="nav-pill" href="#boiler" data-i18n="navBoiler">🔥 보일러</a>
       <a class="nav-pill" href="#laundry" data-i18n="navLaundry">🧺 세탁·건조기</a>
@@ -466,10 +467,6 @@
           <span class="kv-value" data-i18n="deliveryVal">101동 2층 215호 · 공동현관 비밀번호가 없어 문 앞 배송이 바로 가능합니다. (요청사항에 "공동현관 비번 없음 / 문 앞"으로 적어 주세요)</span>
         </div>
         <div class="kv">
-          <span class="kv-label" data-i18n="parkingLabel">주차 안내</span>
-          <span class="kv-value" data-i18n="parkingVal">단지 내 무료 주차 가능<br>• 번거로우시겠지만 들어오시거나 나가실 때 <strong>경비실에서 하루 한 번씩 방문증(주차증)</strong>을 발급받아 주세요.<br>&nbsp;&nbsp;(미발급 시 주차위반 스티커가 부착될 수 있습니다)<br>• <strong>1층 지상(운동장 쪽)</strong> 주차 가능<br>• <strong>지하 1층 이중주차</strong> 시에는 <strong>기어 N단</strong>으로 두고 <strong>연락처</strong>를 꼭 남겨 주세요.</span>
-        </div>
-        <div class="kv">
           <span class="kv-label" data-i18n="wifiNameLabel">와이파이 (SSID)</span>
           <span class="kv-value"><code>DLive5G_0B8E</code></span>
         </div>
@@ -483,6 +480,20 @@
             <div class="photo-caption" data-i18n="capWifi">공유기 Wi-Fi 정보 🔍</div>
           </div>
         </div>
+      </section>
+
+      <!-- Parking -->
+      <section class="card span-2" id="parking">
+        <div class="card-head">
+          <span class="card-icon">🚗</span>
+          <h2 class="card-title" data-i18n="secParking">주차 안내</h2>
+        </div>
+        <ul class="clean" data-i18n="listParking">
+          <li><strong>방문증 발급 (필수)</strong>: 단지 내 무료 주차가 가능합니다. 번거로우시겠지만 들어오시거나 나가실 때 <strong>경비실에서 하루 한 번씩 방문증(주차증)</strong>을 발급받아 주세요.</li>
+          <li><strong>주차 구역</strong>: <strong>1층 지상(운동장 쪽)</strong> 주차가 가능합니다.</li>
+          <li><strong>이중주차 안내</strong>: <strong>지하 1층 이중주차</strong> 시에는 <strong>기어 N단</strong>으로 두고 <strong>연락처</strong>를 꼭 남겨 주세요.</li>
+        </ul>
+        <div class="note-box" data-i18n="noteParking">⚠️ 방문증 미발급 시 주차위반 스티커가 부착될 수 있으니 꼭 챙겨 주세요!</div>
       </section>
 
       <!-- Etiquette & Power -->
@@ -670,6 +681,7 @@
         stayLabel: "입·퇴실 안내",
         stayVal: "입실 15:00 이후 · 퇴실 11:00 (엘리베이터 있음)",
         navAccess: "🔑 출입·와이파이",
+        navParking: "🚗 주차 안내",
         navEtiquette: "👟 기본 수칙",
         navBoiler: "🔥 보일러",
         navLaundry: "🧺 세탁·건조기",
@@ -683,8 +695,13 @@
         doorVal: "공동현관 비번 없음 · 도어락 비번은 입실 직전 문자로 별도 안내",
         deliveryLabel: "배달 · 택배 팁",
         deliveryVal: "101동 2층 215호 · 공동현관 비밀번호가 없어 문 앞 배송이 바로 가능합니다. (요청사항에 \"공동현관 비번 없음 / 문 앞\"으로 적어 주세요)",
-        parkingLabel: "주차 안내",
-        parkingVal: "단지 내 무료 주차 가능<br>• 번거로우시겠지만 들어오시거나 나가실 때 <strong>경비실에서 하루 한 번씩 방문증(주차증)</strong>을 발급받아 주세요.<br>&nbsp;&nbsp;(미발급 시 주차위반 스티커가 부착될 수 있습니다)<br>• <strong>1층 지상(운동장 쪽)</strong> 주차 가능<br>• <strong>지하 1층 이중주차</strong> 시에는 <strong>기어 N단</strong>으로 두고 <strong>연락처</strong>를 꼭 남겨 주세요.",
+        secParking: "주차 안내",
+        listParking: `
+          <li><strong>방문증 발급 (필수)</strong>: 단지 내 무료 주차가 가능합니다. 번거로우시겠지만 들어오시거나 나가실 때 <strong>경비실에서 하루 한 번씩 방문증(주차증)</strong>을 발급받아 주세요.</li>
+          <li><strong>주차 구역</strong>: <strong>1층 지상(운동장 쪽)</strong> 주차가 가능합니다.</li>
+          <li><strong>이중주차 안내</strong>: <strong>지하 1층 이중주차</strong> 시에는 <strong>기어 N단</strong>으로 두고 <strong>연락처</strong>를 꼭 남겨 주세요.</li>
+        `,
+        noteParking: "⚠️ 방문증 미발급 시 주차위반 스티커가 부착될 수 있으니 꼭 챙겨 주세요!",
         wifiNameLabel: "와이파이 (SSID)",
         tbdWifiName: "입력 필요 (공유기 확인)",
         wifiPwLabel: "와이파이 비밀번호",
@@ -776,6 +793,7 @@
         stayLabel: "Check-in / Check-out",
         stayVal: "Check-in after 15:00 · Check-out 11:00 AM (Elevator available)",
         navAccess: "🔑 Access & Wi-Fi",
+        navParking: "🚗 Parking",
         navEtiquette: "👟 House Rules",
         navBoiler: "🔥 Heating",
         navLaundry: "🧺 Laundry",
@@ -789,8 +807,13 @@
         doorVal: "No building entrance PIN · Unit door lock PIN sent via text before check-in",
         deliveryLabel: "Delivery & Parcels",
         deliveryVal: "Bldg 101, 2F, Unit 215 · No lobby PIN is needed, so couriers can deliver straight to the door. (Add \"No lobby PIN / Leave at door\" in delivery notes.)",
-        parkingLabel: "Parking",
-        parkingVal: "Free parking available in the complex<br>• Please stop by the security office when entering or leaving to get a <strong>daily visitor pass</strong>.<br>&nbsp;&nbsp;(Without one, a parking violation sticker may be placed/attached.)<br>• <strong>Ground-level parking (near the playground)</strong> is available.<br>• For <strong>double parking on B1</strong>, leave the gear in <strong>Neutral (N)</strong> with your <strong>phone number</strong> visible.",
+        secParking: "Parking",
+        listParking: `
+          <li><strong>Visitor Pass (Required)</strong>: Free parking is available in the complex. Please stop by the security office when entering or leaving to get a <strong>daily visitor pass</strong>.</li>
+          <li><strong>Parking Area</strong>: <strong>Ground-level parking (near the playground)</strong> is available.</li>
+          <li><strong>Double Parking</strong>: For <strong>double parking on B1</strong>, leave the gear in <strong>Neutral (N)</strong> with your <strong>phone number</strong> clearly visible.</li>
+        `,
+        noteParking: "⚠️ A parking violation sticker may be placed/attached without a visitor pass—please remember to pick one up daily!",
         wifiNameLabel: "Wi-Fi Network (SSID)",
         tbdWifiName: "To be updated",
         wifiPwLabel: "Wi-Fi Password",
